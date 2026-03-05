@@ -1,0 +1,5 @@
+# .sops.yaml
+creation_rules:
+  - path_regex: '.*\.env$'
+    encrypted_regex: ".*"
+  - pgp: 4F8DCD88FBB9230E004731AFC44C38C751BB572F
